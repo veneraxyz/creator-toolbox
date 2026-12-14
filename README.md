@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-pixel.svg" alt="Video Tools 28, open source tools tested on CPU" width="100%"/>
+<img src="assets/banner-pixel.svg" alt="Creator Toolbox, open source tools tested on CPU" width="100%"/>
 
 </div>
 
-# Video Tools 28
+# Creator Toolbox
 
 A field-tested catalog of 28 open source video tools, installed and smoke-tested one by one on a CPU-only Linux VM in December 2026. Every entry below links to the original project. This repo does not bundle their code, it records what actually worked, what needs a GPU or API key, and what to watch out for.
 
